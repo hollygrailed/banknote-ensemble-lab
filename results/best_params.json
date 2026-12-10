@@ -1,0 +1,18 @@
+{
+  "extra_trees": {
+    "max_features": 4,
+    "min_samples_leaf": 1,
+    "n_estimators": 100
+  },
+  "xgboost": {
+    "n_estimators": 335,
+    "learning_rate": 0.3,
+    "max_depth": 2
+  },
+  "catboost": {
+    "iterations": 600,
+    "learning_rate": 0.03,
+    "depth": 6
+  },
+  "best_ensemble": "CatBoost"
+}
